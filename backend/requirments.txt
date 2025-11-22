@@ -1,0 +1,10 @@
+opencv-python
+numpy
+tensorflow
+firebase-admin
+reportlab
+flask
+imutils
+face_recognition
+qrcode
+matplotlib
